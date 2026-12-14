@@ -225,31 +225,31 @@ export const DEFAULT_PRICING_FRONTIER = {
     "claude-sonnet-4-6-20251031": {
       input: 3.0,
       output: 15.0,
-      cached: 1.5,
-      reasoning: 22.5,
-      cache_creation: 3.0,
+      cached: 0.3,
+      reasoning: 15.0,
+      cache_creation: 3.75,
     },
     "claude-sonnet-4.6": {
       input: 3.0,
       output: 15.0,
-      cached: 1.5,
-      reasoning: 22.5,
-      cache_creation: 3.0,
+      cached: 0.3,
+      reasoning: 15.0,
+      cache_creation: 3.75,
     },
     // Claude Opus 4.6 — mais barato que Opus 4 ($5/$25 vs $15/$75)
     "claude-opus-4-6-20251031": {
       input: 5.0,
       output: 25.0,
-      cached: 2.5,
-      reasoning: 37.5,
-      cache_creation: 5.0,
+      cached: 0.5,
+      reasoning: 25.0,
+      cache_creation: 6.25,
     },
     "claude-opus-4.6": {
       input: 5.0,
       output: 25.0,
-      cached: 2.5,
-      reasoning: 37.5,
-      cache_creation: 5.0,
+      cached: 0.5,
+      reasoning: 25.0,
+      cache_creation: 6.25,
     },
     // Common model IDs (without dates) used across providers
     // Intentional duplicates of dot-notation variants (e.g. claude-opus-4.6)
