@@ -160,9 +160,9 @@ export const DEFAULT_PRICING_REGIONAL = {
     "glm-5-turbo": {
       input: 1.2,
       output: 4.0,
-      cached: 0.6,
-      reasoning: 6.0,
-      cache_creation: 1.2,
+      cached: 0.24,
+      reasoning: 4.0,
+      cache_creation: 0,
     },
     "glm-4.7": {
       input: 0.6,

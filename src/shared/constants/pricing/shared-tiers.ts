@@ -360,7 +360,7 @@ export const GLM_PRICING = {
     output: 4.0,
     cached: 0.24,
     reasoning: 4.0,
-    cache_creation: 1.2,
+    cache_creation: 0,
   },
   "glm-4.7-flash": {
     input: 0,
